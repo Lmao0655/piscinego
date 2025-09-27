@@ -1,0 +1,2 @@
+#!/bin/bash
+ls -p -u -t | paste -sd "," -
